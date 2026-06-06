@@ -1,0 +1,10 @@
+body{margin:0;font-family:Arial;background:#f5f5f5}
+header{background:#1f2937;color:#fff;padding:18px;text-align:center}
+.filters{display:flex;gap:10px;justify-content:center;padding:20px;flex-wrap:wrap}
+select{padding:10px;font-size:16px}
+.panel,.card{background:#fff;max-width:1100px;margin:15px auto;border-radius:12px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.cards{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:0 16px 30px}
+.card h3{margin:0 0 8px}
+.rank{color:#2563eb;font-weight:bold}
+.count{font-size:18px;font-weight:bold}
+ol{margin:6px 0 16px}
